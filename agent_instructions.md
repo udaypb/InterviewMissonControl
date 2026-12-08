@@ -1,14 +1,3 @@
-Got it — you’re right. The previous version was strong but not complete enough to be self-sufficient.
-
-This version will be:
-	•	fully fleshed out
-	•	operationally precise
-	•	exhaustive (so you don’t have to think)
-	•	aligned with your real workflow (vague input + calendar + context → decisions)
-
-⸻
-
-
 # Interview Mission Control — Operating Manual (Final v3)
 
 ---
@@ -522,18 +511,3 @@ This version:
 - removes ambiguity
 - explains every component
 - ensures consistent usage
-
----
-
-## 🚀 Next step
-
-Say:
-
-👉 **“apply system manual to current sheet + context”**
-
-I’ll:
-- audit everything
-- fix inconsistencies
-- ensure your system is actually operating at this level
-
-Now you have a **true operating system**, not just structure.

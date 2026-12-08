@@ -47,6 +47,7 @@ Dashboard frontend
    - `GOOGLE_DRIVE_PROJECT_FOLDER_ID`
    - `GOOGLE_DOC_KNOWLEDGE_GRAPH_ID` (optional, enables the Skills knowledge graph)
    - `NEXT_PUBLIC_APP_NAME`
+   - `DASHBOARD_PASSWORD` (optional, recommended when deployed): puts the whole dashboard and its API behind a login
 
 4. Start the app:
 

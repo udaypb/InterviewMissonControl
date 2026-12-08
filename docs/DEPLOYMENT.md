@@ -12,6 +12,8 @@ This project is designed for Vercel.
 - `GOOGLE_DRIVE_PROJECT_FOLDER_ID`
 - `GOOGLE_DOC_KNOWLEDGE_GRAPH_ID` (optional)
 - `NEXT_PUBLIC_APP_NAME`
+- `DASHBOARD_PASSWORD` (recommended): requires a login for every page and API route
+- `DASHBOARD_USER` (optional, default `admin`)
 
 ## Google Setup
 
